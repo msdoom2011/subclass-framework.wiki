@@ -8,14 +8,16 @@
 
 После того, как файл subclass.js или subclass.min.js был загружен, дальнейшая установка будет выглядеть похожим образом:
 
-    <!DOCTYPE html>
-    <html>
-    <head>
-        <meta charset="utf8" />
-        <script src="js/subclass.min.js"></script>
-        ...
-    </head>
-    <body>
-        ...
-    </body>
-    </html>
+```
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf8" />
+    <script src="js/subclass.min.js"></script>
+    ...
+</head>
+<body>
+    ...
+</body>
+</html>
+```
